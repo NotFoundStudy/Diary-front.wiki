@@ -25,8 +25,8 @@
     Support branches? [support/] # 엔터
     Version tag prefix? [] # 엔터
     ```
-* TASK ID로 아래 명령어을 터미널에 입력해서 feature 브랜치를 생성한다.
-    * TASK ID는 trello 작업 이름에서 키워드를 따서 작성
+- TASK ID로 아래 명령어을 터미널에 입력해서 feature 브랜치를 생성한다.
+    - TASK ID는 trello 작업 이름에서 키워드를 따서 작성
 
 ```bash
 git flow feature start -F <TASK ID>
